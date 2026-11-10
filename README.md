@@ -42,6 +42,7 @@ Sou <strong>Djames Suhanko</strong>. No <strong>Clave Sol</strong>, reúno parti
 </p>
 <p align="center">
   <a href="https://midi.clavesol.com.br/"><img src="./assets/apps/app-piano-player-5b31c02.svg" alt="Piano Player — Sintetizador online de midis, com download." width="49%" /></a>
+  <a href="https://jasei.clavesol.com.br/"><img src="./assets/apps/app-jasei-9ffda43.svg" alt="JaSei — Treino musical" width="49%" /></a>
 </p>
 <!-- CLAVESOL-APPS:FIM -->
 
